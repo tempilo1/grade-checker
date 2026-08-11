@@ -12,21 +12,20 @@
     Student Grade Checker
   </h1>
 
+  <!-- ---------------------------left side------------------------------- -->
   <div class="max-w-3xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6">
-
-    <!-- LEFT: input form -->
     <div class="bg-white rounded-2xl shadow p-6">
       <label class="block text-sm font-semibold text-slate-600 mb-1">Student name</label>
       <input id="name" type="text" placeholder="e.g. Temple"
-        class="w-full border border-slate-300 rounded-lg px-3 py-2 mb-4 text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500">
-
+      class="w-full border border-slate-300 rounded-lg px-3 py-2 mb-4 text-slate-800 
+      focus:outline-none focus:ring-2 focus:ring-indigo-500">
       <label class="block text-sm font-semibold text-slate-600 mb-1">Score (0-100)</label>
       <input id="score" type="number" min="0" max="100" placeholder="e.g. 85"
-        class="w-full border border-slate-300 rounded-lg px-3 py-2 mb-4 text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500">
-
+      class="w-full border border-slate-300 rounded-lg px-3 py-2 mb-4 text-slate-800 
+      focus:outline-none focus:ring-2 focus:ring-indigo-500">
       <label class="block text-sm font-semibold text-slate-600 mb-1">Image URL</label>
       <input id="img" type="text" placeholder="https://..."
-        class="w-full border border-slate-300 rounded-lg px-3 py-2 mb-6 text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+      class="w-full border border-slate-300 rounded-lg px-3 py-2 mb-6 text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500">
 
       <button id="checkBtn"
         class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-semibold rounded-lg py-2 transition-colors">
@@ -34,7 +33,7 @@
       </button>
     </div>
 
-    <!-- RIGHT: result -->
+    <!-- ---------------------------right side------------------------------- -->
     <div class="bg-white rounded-2xl shadow p-6 flex flex-col items-center justify-center text-center">
 
       <p id="emptyState" class="text-slate-400">
@@ -43,15 +42,13 @@
 
       <div id="resultCard" class="hidden flex-col items-center">
         <img id="outImg" src="" alt="student photo"
-          class="w-24 h-24 rounded-full object-cover border-4 border-indigo-100 mb-4">
+        class="w-24 h-24 rounded-full object-cover border-4 border-indigo-100 mb-4">
 
         <p id="outName" class="text-lg font-bold text-slate-800 mb-1"></p>
         <p id="outScore" class="text-sm text-slate-500 mb-4"></p>
 
-        <span id="gradeBadge"
-          class="inline-block text-sm font-bold px-4 py-1 rounded-full mb-2 bg-indigo-100 text-indigo-700"></span>
-        <span id="statusBadge"
-          class="inline-block text-xs font-semibold px-3 py-1 rounded-full"></span>
+        <span id="gradeBadge" class="inline-block text-sm font-bold px-4 py-1 rounded-full mb-2 bg-indigo-100 text-indigo-700"></span>
+        <span id="statusBadge" class="inline-block text-xs font-semibold px-3 py-1 rounded-full"></span>
       </div>
 
     </div>

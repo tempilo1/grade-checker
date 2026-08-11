@@ -1,19 +1,19 @@
 // Step 1: Grab all the elements we will need from the page
-var checkBtn = document.getElementById("checkBtn");
 
-var nameInput = document.getElementById("name");
-var scoreInput = document.getElementById("score");
-var imgInput = document.getElementById("img");
+const checkBtn = document.getElementById("checkBtn");
 
-var emptyState = document.getElementById("emptyState");
-var resultCard = document.getElementById("resultCard");
+const nameInput = document.getElementById("name");
+const scoreInput = document.getElementById("score");
+const imgInput = document.getElementById("img");
 
-var outImg = document.getElementById("outImg");
-var outName = document.getElementById("outName");
-var outScore = document.getElementById("outScore");
-var gradeBadge = document.getElementById("gradeBadge");
-var statusBadge = document.getElementById("statusBadge");
+const emptyState = document.getElementById("emptyState");
+const resultCard = document.getElementById("resultCard");
 
+const outImg = document.getElementById("outImg");
+const outName = document.getElementById("outName");
+const outScore = document.getElementById("outScore");
+const gradeBadge = document.getElementById("gradeBadge");
+const statusBadge = document.getElementById("statusBadge");
 
 // Step 2: A function that turns a number score into a letter grade
 function getGrade(score) {
@@ -30,38 +30,37 @@ function getGrade(score) {
   }
 }
 
-
 // Step 3: What happens when the "Check result" button is clicked
 function checkResult() {
 
-  // Read whatever the user typed into the 3 inputs
-  var name = nameInput.value;
-  var score = Number(scoreInput.value);
-  var img = imgInput.value;
+// Read whatever the user typed into the 3 inputs
+  let name = nameInput.value;
+  let score = Number(scoreInput.value);
+  let img = imgInput.value;
 
-  // If the name is empty, use a default one
+// If the name is empty, use a default one
   if (name === "") {
     name = "Unnamed student";
   }
 
-  // If the image link is empty, use a placeholder image
+// If the image link is empty, use a placeholder image
   if (img === "") {
     img = "https://placehold.co/150x150?text=No+Photo";
   }
 
-  // Work out the grade using the function above
-  var grade = getGrade(score);
+// Work out the grade using the function above
+  const grade = getGrade(score);
 
-  // Work out pass or fail
-  var passed = score >= 50;
+// Work out pass or fail
+  const passed = score >= 50;
 
-  // Step 4: Put the values into the result card on the page
+// Step 4: Put the values into the result card on the page
   outImg.src = img;
   outName.textContent = name;
   outScore.textContent = "Score: " + score + " / 100";
   gradeBadge.textContent = "Grade " + grade;
 
-  // Step 5: Color the "Passed" / "Failed" badge
+// Step 5: Color the "Passed" / "Failed" badge
   if (passed) {
     statusBadge.textContent = "Passed";
     statusBadge.style.backgroundColor = "#dcfce7"; // light green
@@ -72,7 +71,7 @@ function checkResult() {
     statusBadge.style.color = "#b91c1c";           // dark red
   }
 
-  // Step 6: Hide the empty message and show the result card
+// Step 6: Hide the empty message and show the result card
   emptyState.style.display = "none";
   resultCard.style.display = "flex";
 }
